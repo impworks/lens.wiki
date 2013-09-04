@@ -36,3 +36,16 @@ If a `catch` clause cannot handle the exception, it can be thrown back without l
             print "oops: {0}" e.Message
         else
             throw
+
+### Finally
+
+The `finally` keyword denotes a block of code that must always be executed. Even if there was an unhandled exception in the `try` section, the code inside `finally` will be executed before the exception bubbles up the callstack. It is sometimes useful for releasing resources or otherwise cleaning up:
+
+    var res = new Resource ()
+    try
+        var data = res.GetValue "test"
+        print "the value is {0}" data
+    catch
+        print "could not get data!"
+    finally
+        res.Dispose ()
