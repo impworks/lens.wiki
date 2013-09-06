@@ -25,3 +25,7 @@ It's possible to cast delegate types as long as their signatures match exactly:
     Array::FindAll
         <| new [1; 5; 10; 15; 20]
         <| fx as Predicate<int>
+
+#### Read more
+
+* [Delegates](https://github.com/impworks/lens/wiki/Creating-delegates)
