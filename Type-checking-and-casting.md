@@ -18,3 +18,10 @@ An object can be casted to another type using the `as` operator:
 Type casting plays an important role in type inference system. For example, it lets you initialize a variable with a `null` value:
 
     var b = null as string
+
+It's possible to cast delegate types as long as their signatures match exactly:
+
+    var fx = (x:int) -> x < 10
+    Array::FindAll
+        <| new [1; 5; 10; 15; 20]
+        <| fx as Predicate<int>
