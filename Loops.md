@@ -29,3 +29,7 @@ Unlike many languages, LENS does not have `break` or `continue` keywords. There 
 ### Return value
 
 The loop can be used as an expression if passed to a function, placed at the right side of an assignment statement or as the last statement of a function. The result is the value of the loop's last line. If the loop has not run a single iteration, the `default` value is returned.
+
+#### Read more
+
+* [Conditions](https://github.com/impworks/lens/wiki/Conditions)
