@@ -14,3 +14,7 @@ When used as an expression, the condition must fulfill the following requirement
 
 * The `else` clause must be specified
 * The expressions returned by both cases must be compatible
+
+#### Read more
+
+* [Loops](https://github.com/impworks/lens/wiki/Loops)
