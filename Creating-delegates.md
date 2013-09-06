@@ -24,3 +24,11 @@ You can also use a placeholder (`_`) instead of some arguments if the existing a
     let d = test<_, _, _> // 3 arguments
 
     let x = test<_, int>       // compile error: "b" and "c" both match
+
+By default, if a method returns any value it's being represented by a `Func<>` delegate, and an `Action<>` otherwise. You can cast the delegate to another using the [type casting operator](https://github.com/impworks/lens/wiki/Type-checking-and-casting).
+
+#### Read more
+
+* [Declaring new functions](https://github.com/impworks/lens/wiki/Functions)
+* [Invoking methods and methods](https://github.com/impworks/lens/wiki/Invoking-methods-and-functions)
+* [Casting delegates](https://github.com/impworks/lens/wiki/Type-checking-and-casting)
