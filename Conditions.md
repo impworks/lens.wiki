@@ -1,6 +1,6 @@
 A condition is represented by the `if` keyword:
 
-```
+```csharp
 let a = 10
 if a > 5 then
     print "a is bigger than 5"
@@ -10,7 +10,7 @@ else
 
 In LENS, the condition statement can be used as an expression:
 
-```
+```csharp
 var stmt = if a > 5 then "bigger" else "smaller"
 ```
 
