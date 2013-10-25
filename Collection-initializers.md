@@ -6,23 +6,31 @@ Collections can contain `null` values, but there must be at least one non-null e
 
 #### Arrays
 
-    let arr = new [1; 2; 3]
-    arr.Length                  // 3
+```
+let arr = new [1; 2; 3]
+arr.Length                  // 3
+```
 
 #### Lists
 
-    let list = new [ [1; 2; 3] ]
-    list.Add 4
-    list.Count                  // 4
+```
+let list = new [[1; 2; 3]]
+list.Add 4
+list.Count                  // 4
+```
 
 #### Dictionaries
 
-    var dict = new { "hello" => 5; "world" => 42 }
+```
+var dict = new { "hello" => 5; "world" => 42 }
+```
 
 Any type can be used as a key for the dictionary, provided it implements the `GetHashCode` and `Equals` methods - this is required by the `Dictionary<TKey, TValue>` type. All the keys must have *exactly the same* type: the best common type is inferred for values only.
 
 #### Tuples
 
-    var tuple = new (1; "hello"; true)
+```
+var tuple = new (1; "hello"; true)
+```
 
 The tuple can contain a maximum of 7 items. For more values, please use a `record`.
