@@ -6,14 +6,14 @@ Collections can contain `null` values, but there must be at least one non-null e
 
 #### Arrays
 
-```
+```csharp
 let arr = new [1; 2; 3]
 arr.Length                  // 3
 ```
 
 #### Lists
 
-```
+```csharp
 let list = new [[1; 2; 3]]
 list.Add 4
 list.Count                  // 4
@@ -21,7 +21,7 @@ list.Count                  // 4
 
 #### Dictionaries
 
-```
+```csharp
 var dict = new { "hello" => 5; "world" => 42 }
 ```
 
@@ -29,7 +29,7 @@ Any type can be used as a key for the dictionary, provided it implements the `Ge
 
 #### Tuples
 
-```
+```csharp
 var tuple = new (1; "hello"; true)
 ```
 
