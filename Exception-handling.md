@@ -4,13 +4,13 @@ In .NET, exceptions are objects that represent an abnormal behaviour in the prog
 
 To throw N expression, the `throw` keyword is used:
 
-```
+```csharp
 throw new InvalidOperationException "Something went wrong!"
 ```
 
 LENS also has the `fail` function that throws a basic `Exception`:
 
-```
+```csharp
 fail "Error..."
 ```
 
@@ -18,7 +18,7 @@ fail "Error..."
 
 To catch an exception, the code must be enclosed in a `try` block:
 
-```
+```csharp
 try
     Math::Sqrt (-1)
 catch e:ArgumentException
@@ -35,7 +35,7 @@ Exceptions of a more specific type must be handled before exceptions of a less s
 
 If a `catch` clause cannot handle the exception, it can be thrown back without losing the stacktrace:
 
-```
+```csharp
 try
     doSomething ()
 catch e:SomeException
@@ -49,7 +49,7 @@ catch e:SomeException
 
 The `finally` keyword denotes a block of code that must always be executed. Even if there was an unhandled exception in the `try` section, the code inside `finally` will be executed before the exception bubbles up the callstack. It is sometimes useful for releasing resources or otherwise cleaning up:
 
-```
+```csharp
 var res = new Resource ()
 try
     var data = res.GetValue "test"
