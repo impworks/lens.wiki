@@ -4,7 +4,7 @@ LENS provides two ways of defining a custom data structure inside the script: vi
 
 A record contains several named fields of different types:
 
-```
+```csharp
 record Cat
     Name : string
     Age : int
@@ -13,7 +13,7 @@ record Cat
 
 Instances of records are created using the `new` keyword. Records always have two constructors defined: the default one and the one that initializes all fields in specified order.
 
-```
+```csharp
 var madTom = new Cat ()
 var mrWhiskers = new Cat "Mr Whiskers" 2 true
 var tardar = new Cat "Tardar Sauce" 1 false
@@ -25,7 +25,7 @@ Records also get `GetHashCode` and equality comparison methods for free!
 
 A type in LENS defines a list of possible values. It is similar to the `enum` construct from C#, but type labels in LENS may have tags associated with them:
 
-```
+```csharp
 type Suit
     Hearts
     Clubs
