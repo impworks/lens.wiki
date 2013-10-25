@@ -32,6 +32,7 @@ var a = true
 fx1 ()                             // a = 1
 fx2 ()                             // a = test
 print "script body: a = {0}" a     // a = true
+```
 
 ### Return value
 
