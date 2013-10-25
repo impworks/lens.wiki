@@ -4,22 +4,28 @@ In .NET, exceptions are objects that represent an abnormal behaviour in the prog
 
 To throw N expression, the `throw` keyword is used:
 
-    throw new InvalidOperationException "Something went wrong!"
+```
+throw new InvalidOperationException "Something went wrong!"
+```
 
 LENS also has the `fail` function that throws a basic `Exception`:
 
-    fail "Error..."
+```
+fail "Error..."
+```
 
 ### Catching exceptions
 
 To catch an exception, the code must be enclosed in a `try` block:
 
-    try
-        Math::Sqrt (-1)
-    catch e:ArgumentException
-        print "Argument {0} is invalid!" e.Message
-    catch
-        print "oops..."
+```
+try
+    Math::Sqrt (-1)
+catch e:ArgumentException
+    print "Argument {0} is invalid!" e.Message
+catch
+    print "oops..."
+```
 
 As the example above shows, the `try` block may be followed by one or more `catch` blocks that will be executed if an exception of the specified type happens to be thrown.
 
