@@ -1,5 +1,10 @@
 ### Version 1.1
 
+* The parser has been completely rewritten:
+    * `FSharp` and `FParsec` dependencies removed
+    * Huge speed-up
+    * Improved error reporting
+    * The entire compiler is now a single assembly of 270 kb.
 * The `for` loop that works as both `for` and `foreach` loops:
 
         for a in 1..10 do
@@ -7,11 +12,13 @@
 
 * The `pure` modifier enables automatic memoization for a function
 * Unitialized variables: `var x : int`
-* The parser has been completely rewritten:
-    * `FSharp` and `FParsec` dependencies removed
-    * Huge speed-up
-    * Improved error reporting
-    * The entire parser is now a single tiny assembly
+* Multiline object initializers
+
+        var x = new [
+            "hello there"
+            fmt "{0}, {1} and {2}" 1 true 2.5
+        ]
+
 * Various syntax improvements:
     * Function definitions became more clear with arguments in parens:
 
