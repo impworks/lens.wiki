@@ -42,7 +42,7 @@ type Card
 
 If the label does not have a tag, its name is declared as a global read-only property. Otherwise a global eponymous function is created:
 
-```
+```csharp
 var sp = Spades
 var ace = Ace Spades
 var ten = ValueCard new (Clubs; 10)
