@@ -1,7 +1,6 @@
 ### Nearest future
 
 * Ability to subscribe to events
-* Enumerators support via `yield` keyword
 * Short assignment operators
 * Binary operators
 
@@ -10,6 +9,7 @@
 * Attributes
 * Generic functions and records declaration
 * Pattern matching
+* Enumerators support via `yield` keyword
 * Object initialization
 
 ### Far future
