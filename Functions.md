@@ -1,6 +1,6 @@
 A LENS script can define custom functions using the `fun` keyword. Here are a few examples:
 
-```
+```csharp
 fun report ->
     println "{0}: everything is fine!" DateTime.Now
 
@@ -19,7 +19,7 @@ A function must have a name and a body. If the whole body is a single expression
 
 Each function has its own namespace:
 
-```
+```csharp
 fun fx1 ->
     var a = 1
     print "fx1: a = {0}" a
@@ -40,7 +40,7 @@ The return value of a function is its last expression. Control statements like `
 
 The type of the last expression must be compatible to the return type specified in the function declaration. If no return value is desired, a `unit` literal can be used:
 
-```
+```csharp
 fun check (x:int y:int) ->
     if x < y then print "less!"
     () // unit literal means "no return"
@@ -50,7 +50,7 @@ fun check (x:int y:int) ->
 
 If a function should modify several values from the calling site, they can be passed by reference using the `ref` keyword:
 
-```
+```csharp
 fun replace (x:ref int y:ref int) ->
     let tmp = x
     x = y
@@ -64,7 +64,7 @@ print "x = {0}, y = {1}" x y  // x = 2, y = 1
 
 Since there are no un-initialized variables in LENS, there is no `out` modifier. If you need to call a method that has an `out` argument, use the `ref`:
 
-```
+```csharp
 var oneStr = "1"
 var oneNum : int
 int::TryParse oneStr (ref oneNum)
