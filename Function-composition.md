@@ -1,5 +1,3 @@
-### Function composition
-
 Several functions can be piped together, so that the return of one function is the argument to the next one. The `:>` operator is used to compose functions.
 
 Consider the following code sample:
