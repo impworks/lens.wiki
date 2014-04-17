@@ -1,4 +1,4 @@
-### Version 1.1
+### Version 2.0
 
 * The parser has been completely rewritten:
     * `FSharp` and `FParsec` dependencies removed
@@ -41,6 +41,11 @@
                         a = a + 1
             catch e:Exception
                 print "fail: {0}" e.Message
+
+### Version 1.1
+
+* Constant expressions are evaluated at compile time
+* Several bugfixes
 
 ### Version 1.0
 
