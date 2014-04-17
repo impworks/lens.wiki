@@ -62,7 +62,7 @@ replace (ref x) (ref y)
 print "x = {0}, y = {1}" x y  // x = 2, y = 1
 ```
 
-Since there are no un-initialized variables in LENS, there is no `out` modifier. If you need to call a method that has an `out` argument, use the `ref`:
+There is no `out` modifier in LENS, because there is no such thing as an uninitialized variable. If you need to call a method that has an `out` argument, use the same good old `ref`:
 
 ```csharp
 var oneStr = "1"
@@ -71,4 +71,4 @@ int::TryParse oneStr (ref oneNum)
 print oneNum                       // 1
 ```
 
-Please note that ref arguments cannot be closured.
+Please note that ref arguments cannot be closured. This limitation is imposed by the .NET framework itself.
