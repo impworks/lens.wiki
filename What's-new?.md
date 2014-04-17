@@ -1,3 +1,23 @@
+### Version 3.0
+
+* Automatic inference for lambda argument types:
+
+        new [1; 2; 3; 4; 5]
+            |> Where (x -> x**2 < 10) // x is inferred to be int
+
+* Full support for variadic functions and constructors
+* Partial application for any callable types:
+
+        let sum = (x:int y:int) -> x + y
+        let add3 = sum _ 3
+
+* `finally` keyword for the `try` block
+
+Fixed bugs:
+
+* Loop variables are now closured correctly
+* Calling a method of a base interface type on derived one now works
+
 ### Version 2.0
 
 * The parser has been completely rewritten:
