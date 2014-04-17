@@ -19,30 +19,15 @@ Throws a new `Exception` with given message.
 
 Formats a string. Is a shorthand to `string::Format`.
 
-Has overrides for up to 10 arguments:
-
-* `fmt:string (s:string x1:obj)`
-* `fmt:string (s:string x1:obj x2:obj)`
-* `fmt:string (s:string x1:obj x2:obj x3:obj)`
-* `fmt:string (s:string x1:obj x2:obj x3:obj x4:obj)`
-* `fmt:string (s:string x1:obj x2:obj x3:obj x4:obj x5:obj)`
-* `fmt:string (s:string x1:obj x2:obj x3:obj x4:obj x5:obj x6:obj)`
-* `fmt:string (s:string x1:obj x2:obj x3:obj x4:obj x5:obj x6:obj x7:obj)`
-* `fmt:string (s:string x1:obj x2:obj x3:obj x4:obj x5:obj x6:obj x7:obj x8:obj)`
-* `fmt:string (s:string x1:obj x2:obj x3:obj x4:obj x5:obj x6:obj x7:obj x8:obj x9:obj)`
-* `fmt:string (s:string x1:obj x2:obj x3:obj x4:obj x5:obj x6:obj x7:obj x8:obj x9:obj x10:obj)`
+* `fmt:string (s:string x1:obj...)`
 
 ### `print`
 
 Prints a string to the console with optional formatting. Is a shorthand for `Console::Write`.
 
-Has overrides for up to 10 arguments.
-
 ### `println`
 
 Prints a string to the console with optional formatting and a newline character. Is a shorthand for `Console::WriteLine`.
-
-Has overrides for up to 10 arguments.
 
 ### `rand`
 
@@ -96,8 +81,10 @@ Overrides:
 
 Is used as an extension method:
 
-    let nums = 1.to 10
-    let chars = "A".to "Z"
+```csharp
+let nums = 1.to 10
+let chars = "A".to "Z"
+```
 
 For the `string` overrides, the `from` and `to` arguments must be one-character strings. Otherwise an `ArgumentException` is issued!
 
