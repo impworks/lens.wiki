@@ -72,3 +72,16 @@ print oneNum                       // 1
 ```
 
 Please note that ref arguments cannot be closured. This limitation is imposed by the .NET framework itself.
+
+### Functions with variadic arguments
+
+Much like in C#, you can declare a function that accepts an arbitrary list of values. The ellipsis type modifier is used in the last argument:
+
+```csharp
+fun count:int (data:object...) -> data.Length
+
+count 1 2 3                        // 3
+count 5 4 3 2 true                 // 5
+```
+
+Please note that there is no explicit array specification on the argument type! `T[]...` would be considered an array of arrays!
