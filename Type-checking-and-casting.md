@@ -25,10 +25,11 @@ Type casting plays an important role in type inference system. For example, it l
 var b = null as string
 ```
 
-It's possible to cast delegate types as long as their signatures match exactly:
+When using delegates in-place, their type is usually automatically inferred.
+However, it's also possible to cast delegate types as long as their signatures match exactly:
 
 ```csharp
-let fx = (x:int) -> x < 10
+let fx = (x:int) -> x < 10 // Func<int, bool>
 Array::FindAll
     <| new [1; 5; 10; 15; 20]
     <| fx as Predicate<int>
