@@ -12,15 +12,6 @@ print (c1 2) // 6
 print (c2 2) // 5
 ```
 
-The first function in line may have as many arguments as it is desired:
-
-```csharp
-let sum = (a:int b:int c:int) -> a + b + c
-let tostr = (x:int -> x.ToString())
-
-let composed = sum :> tostr // (int, int, int -> string)
-```
-
 Static methods are also supported:
 
 ```csharp
@@ -32,10 +23,17 @@ invParse "37" "13" // 1337
 
 ### Partial application
 
-Function composition requires latter functions to receive only a single parameter. You may, however, use lambdas to closure values:
+The first function in line may have as many arguments as it is desired. The latter, however, may only have one argument. As the type of the argument can easily be inferred, it may be omitted at lambda definition:
+
+```csharp
+let sum = (a:int b:int c:int) -> a + b + c
+let composed = sum :> (x -> x.ToString()) // (int, int, int -> string)
+```
+
+Partial application may come in handy when you need to chain in a function that accepts more than 1 argument:
 
 ```csharp
 fun add:int (x:int y:int) -> x + y
-let addTwo = int::TryParse<string> :> (x:int -> add 2 x)
+let addTwo = int::TryParse<string> :> add 2 _
 addTwo "40" // 42
 ```
