@@ -6,17 +6,19 @@
             |> Where (x -> x**2 < 10) // x is inferred to be int
 
 * Full support for variadic functions and constructors
+* Instantiation of empty arrays by size, like in C#
 * Partial application for any callable types:
 
         let sum = (x:int y:int) -> x + y
         let add3 = sum _ 3
 
-* `finally` keyword for the `try` block
+* Underscore name for unneeded arguments in lambdas and functions
 
 Fixed bugs:
 
 * Loop variables are now closured correctly
 * Calling a method of a base interface type on derived one now works
+* Built-in types now work properly in saved assemblies
 
 ### Version 2.0
 
@@ -65,6 +67,7 @@ Fixed bugs:
 ### Version 1.1
 
 * Constant expressions are evaluated at compile time
+* `finally` keyword for the `try` block
 * Several bugfixes
 
 ### Version 1.0
