@@ -16,6 +16,5 @@
 
 * Visual Studio integration
 * Debug symbols generation
-* Reverse type detection system to infer lambda argument types automatically
 
 Help is always welcome!
