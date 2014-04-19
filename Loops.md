@@ -2,7 +2,7 @@
 
 The basic precondition loop is declared using the `while` keyword:
 
-```
+```csharp
 var a = 0
 while a < 10 do
     println "{0}..." a
@@ -13,7 +13,7 @@ while a < 10 do
 
 To iterate over a list of values one can use the `for` loop:
 
-```
+```csharp
 let data = new [1; 2; 3; 4; 5]
 for i in data do
     print "the value is {0}!" i
@@ -21,7 +21,7 @@ for i in data do
 
 The same keyword can also be used to define a classic index loop:
 
-```
+```csharp
 for i in 1 .. 5 do
     print i
 ```
