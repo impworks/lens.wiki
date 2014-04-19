@@ -2,15 +2,26 @@
 
 * Automatic inference for lambda argument types:
 
-        new [1; 2; 3; 4; 5]
-            |> Where (x -> x**2 < 10) // x is inferred to be int
+    ```csharp
+    new [1; 2; 3; 4; 5]
+        |> Where (x -> x**2 < 10) // x is inferred to be int
+    ```
 
 * Full support for variadic functions and constructors
 * Instantiation of empty arrays by size, like in C#
 * Partial application for any callable types:
 
-        let sum = (x:int y:int) -> x + y
-        let add3 = sum _ 3
+    ```csharp
+    let sum = (x:int y:int) -> x + y
+    let add3 = sum _ 3
+    ```
+
+* The `using` block to manage `IDisposable` resources:
+
+    ```csharp
+    using x = new FileStream "file.txt"
+        x.Write "some data"
+    ```
 
 * Underscore name for unneeded arguments in lambdas and functions
 
@@ -29,40 +40,50 @@ Fixed bugs:
     * The entire compiler is now a single assembly of 270 kb.
 * The `for` loop that works as both `for` and `foreach` loops:
 
-        for a in 1..10 do
-            print "a"
+    ```csharp
+    for a in 1..10 do
+        print "a"
+    ```
 
 * The `pure` modifier enables automatic memoization for a function
 * Unitialized variables: `var x : int`
 * Multiline object initializers
 
-        var x = new [
-            "hello there"
-            fmt "{0}, {1} and {2}" 1 true 2.5
-        ]
+    ```csharp
+    var x = new [
+        "hello there"
+        fmt "{0}, {1} and {2}" 1 true 2.5
+    ]
+    ```
 
 * Various syntax improvements:
     * Function definitions became more clear with arguments in parens:
 
-            fun add:int (x:int y:int) -> x + y
+        ```csharp
+        fun add:int (x:int y:int) -> x + y
+        ```
 
     * No braces around the single argument of a lambda:
 
-            getPoints ()
-                |> Where (p:Point -> p.X < 10)
-                |> Select (p:Point -> fmt "{0}:{1}" p.X p.Y)
+        ```csharp
+        getPoints ()
+            |> Where (p:Point -> p.X < 10)
+            |> Select (p:Point -> fmt "{0}:{1}" p.X p.Y)
+        ```
 
     * No braces for `if`, `while` and `catch`:
 
-            try
-                if a > 10 then
-                    fail "error"
-                else
-                    while a < 10 do
-                        println "a = {0}" a
-                        a = a + 1
-            catch e:Exception
-                print "fail: {0}" e.Message
+        ```csharp
+        try
+            if a > 10 then
+                fail "error"
+            else
+                while a < 10 do
+                    println "a = {0}" a
+                    a = a + 1
+        catch e:Exception
+            print "fail: {0}" e.Message
+        ```
 
 ### Version 1.1
 
