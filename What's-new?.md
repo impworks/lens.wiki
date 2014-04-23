@@ -4,8 +4,9 @@
 
     ```csharp
     new [1; 2; 3; 4; 5]
-        |> Where (x -> x**2 < 10) // x is inferred to be int
+        |> Where x -> x**2 < 10 // x is inferred to be int
     ```
+    Also, braces are no longer required if lambda is the only argument of a method.
 
 * Full support for variadic functions and constructors
 * Instantiation of empty arrays by size, like in C#
@@ -19,7 +20,7 @@
 * The `using` block to manage `IDisposable` resources:
 
     ```csharp
-    using x = new FileStream "file.txt"
+    using x = new FileStream "file.txt" do
         x.Write "some data"
     ```
 
