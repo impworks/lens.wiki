@@ -1,7 +1,6 @@
 ### Nearest future
 
 * Ability to subscribe to events
-* Short assignment operators
 * Binary operators
 
 ### Forseeable future
