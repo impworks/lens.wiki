@@ -1,3 +1,21 @@
+### Upcoming version
+
+* Shorthand assignment operators:
+
+    ```csharp
+    x += 1
+    ```
+
+* Enhanced operator semantics for collections - concatenation via `+` operator and repetition via `*`:
+
+    ```csharp
+    var data = new [1; 2; 3]
+    data + data // [1; 2; 3; 1; 2; 3]
+    data * 2    // the same
+    ```
+
+* Improved error reporting in Lens Console
+
 ### Version 3.0
 
 * Automatic inference for lambda argument types:
