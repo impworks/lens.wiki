@@ -24,8 +24,8 @@ let value = tupler 2 1
 If the callable expression is a method with overloads, the specified list of arguments must unambiguously define one exact overload. Otherwise, an error is thrown:
 
 ```csharp
-fun fx:int (x:int y:int) -> x + y
-fun fx:string (x:int y:string) -> x.ToString() + y
+fun plus:int (x:int y:int) -> x + y
+fun plus:string (x:int y:string) -> x.ToString() + y
 
 var addInt = plus _ 2 // OK
-var wtf = plus 2 _    // Both functions match -> would not compile
+var wtf = plus 2 _    // Both functions match, would not compile
