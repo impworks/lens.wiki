@@ -37,8 +37,7 @@ A particularly useful feature of lambda expressions is that they closure the sco
 ```csharp
 var count = 0
 var arr = new [5; 4; 3; 2; 1]
-Array::ForEach
-    <| x -> count = count + 1
+Array::ForEach (x -> count = count + 1)
 println "There are {0} items in an array" count
 ```
 
