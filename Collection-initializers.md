@@ -33,4 +33,4 @@ Any type can be used as a key for the dictionary, provided it implements the `Ge
 var tuple = new (1; "hello"; true)
 ```
 
-The tuple can contain a maximum of 7 items. For more values, please use a `record`.
+Due to the limitations of the .NET framework, a tuple cannot contain more than 7 items. For more values, please use a `record`. Nested tuples also work, but this approach is inferior because it results in clumsy code.
