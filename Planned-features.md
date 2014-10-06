@@ -1,18 +1,16 @@
 ### Nearest future
 
 * Ability to subscribe to events
-* Binary operators
 
 ### Forseeable future
 
 * Attributes
-* Generic functions and records declaration
-* Pattern matching
-* Enumerators support via `yield` keyword
 * Object initialization
 
 ### Far future
 
+* Generic functions and records declaration
+* Enumerators support via `yield` keyword
 * Visual Studio integration
 * Debug symbols generation
 
