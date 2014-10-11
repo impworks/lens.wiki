@@ -4,7 +4,7 @@ LENS provides two ways of defining a custom data structure inside the script: vi
 
 A record contains several named fields of different types:
 
-```csharp
+```fsharp
 record Cat
     Name : string
     Age : int
@@ -13,10 +13,10 @@ record Cat
 
 Instances of records are created using the `new` keyword. Records always have two constructors defined: the default one and the one that initializes all fields in specified order.
 
-```csharp
-var madTom = new Cat ()
-var mrWhiskers = new Cat "Mr Whiskers" 2 true
-var tardar = new Cat "Tardar Sauce" 1 false
+```fsharp
+let madTom = new Cat ()
+let mrWhiskers = new Cat "Mr Whiskers" 2 true
+let tardar = new Cat "Tardar Sauce" 1 false
 ```
 
 Records also get `GetHashCode` and equality comparison methods for free!
@@ -25,7 +25,7 @@ Records also get `GetHashCode` and equality comparison methods for free!
 
 A type in LENS defines a list of possible values. It is similar to the `enum` construct from C#, but type labels in LENS may have tags associated with them:
 
-```csharp
+```fsharp
 type Suit
     Hearts
     Clubs
@@ -42,10 +42,10 @@ type Card
 
 If the label does not have a tag, its name is declared as a global read-only property. Otherwise a global eponymous function is created:
 
-```csharp
-var sp = Spades
-var ace = Ace Spades
-var ten = ValueCard new (Clubs; 10)
+```fsharp
+let sp = Spades
+let ace = Ace Spades
+let ten = ValueCard new (Clubs; 10)
 ```
 
 ### Inheritance
