@@ -141,6 +141,43 @@ match keyValue with
     case key => value then fmt "key = {0}; value = {1}" key value
 ```
 
+#### 9. Regex rule
+
+You can test a string against a regular expression encased in `#` characters:
+
+```csharp
+match "String" with
+    case #^[a-z]+$# then 1
+    case #^[a-z]+$#i then 2
+```
+
+The following regex modifiers are available:
+
+* `i = RegexOptions.IgnoreCase`
+* `m = RegexOptions.Multiline`
+* `s = RegexOptions.Singleline`
+* `c = RegexOptions.CultureInvariant`
+
+A unique feature in LENS regex pattern matching is that named groups are extracted into variables:
+
+```csharp
+match "My name is John" with
+    case #^My name is (?<name>\w+)$#i then fmt "Hello, {0}" name
+
+// Result: "Hello, John"
+```
+
+By default, the extracted variables are of `string` type. However, it's possible to automatically convert extracted values to a primitive type:
+
+```csharp
+match "I have 2 cookies" with
+    case #^I have (?<count:int>\d+) cookies$# then fmt "Twice as much will be {0}" (count * 2)
+
+// Result: "Twice as much will be 4"
+```
+
+To be able to convert to type `T`, it must provide a `T Parse(string value)` method.
+
 ### Alternate rules
 
 Several rules can be stacked up to yield the same expression using the vertical bar:
