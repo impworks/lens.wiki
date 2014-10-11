@@ -4,7 +4,7 @@ Pattern matching is a powerful feature found in many contemporary functional pro
 
 The `match` expression consists of an expression to check and a set of rules, each optionally returning an expression:
 
-```csharp
+```fsharp
 var x = rand 1 10
 match x with
     case 1 then "one"
@@ -29,7 +29,7 @@ The rule matches if the expression equals the specified literal.
 
 Any identifier found in the rule is a name binding. The matched expression is captured into a variable which is available in the expression that is returned by the rule:
 
-```csharp
+```fsharp
 match 1 with
     case x then fmt "the value is {0}" x
 ```
@@ -38,7 +38,7 @@ The underscore character (`_`) is special: it means we do not care about the act
 
 Name binding can provide an explicit type signature. Then it will only match if the expression is really of the specified type:
 
-```csharp
+```fsharp
 var ex = getException ()
 match ex with
     case x:ArgumentException then "Arguments are invalid"
@@ -50,7 +50,7 @@ match ex with
 
 A numeric value can be checked for being in a range. The range borders are inclusive:
 
-```csharp
+```fsharp
 var x = rand 1 10
 match x with
     case 1..5 then "less than five"
@@ -62,7 +62,7 @@ match x with
 
 Tuple can be decomposed into its elements, applying a rule to each item:
 
-```csharp
+```fsharp
 let tuple = new (1; 2; "test")
 match tuple with
     (x; y; str) -> fmt "{0} = {1}" str (x + y) // test = 3
@@ -72,7 +72,7 @@ match tuple with
 
 Arrays and sequences can be split into items:
 
-```csharp
+```fsharp
 match array with
     case [] then "empty"
     case [x] then fmt "one item: {0}" x
@@ -83,7 +83,7 @@ match array with
 
 One of the elements can be specified with the `...` prefix. This will mean that it matches not just one item, but a whole subsequence containing zero or more items:
 
-```csharp
+```fsharp
 fun length:int (array:object[]) ->
     match array with
         case [] then 0
@@ -97,7 +97,7 @@ For arrays arrays, `IList<T>` and other collections of finite size, the subseque
 
 Records and types defined in the LENS script can be decomposed into fields (or label):
 
-```csharp
+```fsharp
 record Point
     X : int
     Y : int
@@ -115,7 +115,7 @@ Only the values of specified fields are checked. Fields that are not specified w
 
 Types with labels can also be checked and decomposed:
 
-```csharp
+```fsharp
 type Expr
     IntExpr of int
     StringExpr of string
@@ -136,7 +136,7 @@ Please note that the type pattern requires the `of` keyword and the existance of
 
 To match a dictionary entry, use the special `=>` syntax:
 
-```csharp
+```fsharp
 match keyValue with
     case key => value then fmt "key = {0}; value = {1}" key value
 ```
@@ -145,7 +145,7 @@ match keyValue with
 
 You can test a string against a regular expression encased in `#` characters:
 
-```csharp
+```fsharp
 match "String" with
     case #^[a-z]+$# then 1
     case #^[a-z]+$#i then 2
@@ -160,7 +160,7 @@ The following regex modifiers are available:
 
 A unique feature in LENS regex pattern matching is that named groups are extracted into variables:
 
-```csharp
+```fsharp
 match "My name is John" with
     case #^My name is (?<name>\w+)$#i then fmt "Hello, {0}" name
 
@@ -169,7 +169,7 @@ match "My name is John" with
 
 By default, the extracted variables are of `string` type. However, it's possible to automatically convert extracted values to a primitive type:
 
-```csharp
+```fsharp
 match "I have 2 cookies" with
     case #^I have (?<count:int>\d+) cookies$# then fmt "Twice as much will be {0}" (count * 2)
 
@@ -182,7 +182,7 @@ To be able to convert to type `T`, it must provide a `T Parse(string value)` met
 
 Several rules can be stacked up to yield the same expression using the vertical bar:
 
-```csharp
+```fsharp
 match number with
     case 1 | 2 | 3 then "one, two or three"
     case _ then "other number"
@@ -194,7 +194,7 @@ If there are any name bindings, they must match exactly in all of the alternativ
 
 Rules can also be augmented by arbitrary expressions which must evaluate to `true` for the rule to match. The `when` keyword is used:
 
-```csharp
+```fsharp
 match x with
     case y when y % 2 == 0 then "even"
     case _ then "odd"
