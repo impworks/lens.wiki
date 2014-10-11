@@ -2,7 +2,7 @@ If no arguments have been passed to a method or a function, it is converted to a
 
 Here's an example of creating a delegate: we're defining a nice short alias for a commonly called method.
 
-```csharp
+```fsharp
 let isEmpty = string::IsNullOrEmpty // shorthand
 isEmpty ""      // true
 isEmpty "hello" // false
@@ -10,7 +10,7 @@ isEmpty "hello" // false
 
 If the method or function is overloaded, it's possible to specify argument types to get the exact desired overload:
 
-```csharp
+```fsharp
 var abs = Math::Abs<int>
 abs (-10)
 abs 1.3                     // compile error: abs accepts `int` only
@@ -18,7 +18,7 @@ abs 1.3                     // compile error: abs accepts `int` only
 
 You can also use a placeholder (`_`) instead of some arguments if the existing arguments match only one function:
 
-```csharp
+```fsharp
 fun test (x:int) -> print "a"
 fun test (x:int y:int) -> print "b"
 fun test (x:string y:int) -> print "c"
@@ -33,7 +33,7 @@ let x = test<_, int>       // compile error: "b" and "c" both match
 
 If the method is not overloaded (meaning the type has only one method with the same name), argument types may be omitted:
 
-```csharp
+```fsharp
 fun SomeCrazyMethodName:string (x:int y:int z:int) ->
     fmt "result = {0}" (x + y + z)
 
