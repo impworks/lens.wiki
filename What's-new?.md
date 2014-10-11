@@ -1,5 +1,7 @@
 ### Upcoming version
 
+* [Pattern matching](https://github.com/impworks/lens/wiki/Pattern-Matching)
+
 * Shorthand assignment operators:
 
     ```csharp
