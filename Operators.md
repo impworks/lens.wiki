@@ -8,84 +8,84 @@ The following operators exist in LENS, sorted ascending by priority:
     </tr>
     <tr>
         <td rowspan="4">1</td>
-        <td><pre>&amp;&amp;</pre></td>
+        <td>&amp;&amp;</td>
         <td>Boolean AND</td>
     </tr>
     <tr>
-        <td><pre>||</pre></td>
+        <td>||</td>
         <td>Boolean OR</td>
     </tr>
     <tr>
-        <td><pre>^^</pre></td>
+        <td>^^</td>
         <td>Boolean XOR</td>
     </tr>
     <tr>
-        <td><pre>not</pre></td>
+        <td>not</td>
         <td>Unary boolean negation</td>
     </tr>
     <tr>
         <td rowspan="6">2</td>
-        <td><pre>==</pre></td>
+        <td>==</td>
         <td>Equal</td>
     </tr>
     <tr>
-        <td><pre>&lt;&gt;</pre></td>
+        <td>&lt;&gt;</td>
         <td>Not Equal</td>
     </tr>
     <tr>
-        <td><pre>&lt;</pre></td>
+        <td>&lt;</td>
         <td>Less</td>
     </tr>
     <tr>
-        <td><pre>&lt;=</pre></td>
+        <td>&lt;=</td>
         <td>Less or equal</td>
     </tr>
     <tr>
-        <td><pre>&gt;</pre></td>
+        <td>&gt;</td>
         <td>Greater</td>
     </tr>
     <tr>
-        <td><pre>&gt;=</pre></td>
+        <td>&gt;=</td>
         <td>Greater or equal</td>
     </tr>
     <tr>
         <td rowspan="2">3</td>
-        <td><pre>&lt;:</pre></td>
+        <td>&lt;:</td>
         <td>Shift left</td>
     </tr>
     <tr>
-        <td><pre>:&gt;</pre></td>
+        <td>:&gt;</td>
         <td>Shift right / function composition</td>
     </tr>
     <tr>
         <td rowspan="3">4</td>
-        <td><pre>+</pre></td>
+        <td>+</td>
         <td>Addition / concatenation</td>
     </tr>
     <tr>
-        <td><pre>-</pre></td>
+        <td>-</td>
         <td>Subtraction</td>
     </tr>
     <tr>
-        <td><pre>-</pre></td>
+        <td>-</td>
         <td>Unary negation</td>
     </tr>
     <tr>
         <td rowspan="3">5</td>
-        <td><pre>*</pre></td>
+        <td>*</td>
         <td>Multiplication / repetition</td>
     </tr>
     <tr>
-        <td><pre>/</pre></td>
+        <td>/</td>
         <td>Division</td>
     </tr>
     <tr>
-        <td><pre>%</pre></td>
+        <td>%</td>
         <td>Division remainder</td>
     </tr>
     <tr>
         <td>6</td>
-        <td><pre>**</pre></td>
+        <td>**</td>
         <td>Raise to power</td>
     </tr>
 </table>
