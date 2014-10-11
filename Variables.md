@@ -22,7 +22,7 @@ var c : Point     // Point(0, 0)
 
 Immutable variables are defined using the `let` keyword. They ensure that the value is assigned only once and will not change over time. Unlike a constant in C#, an immutable variable may be initialized with an expression evaluated during runtime.
 
-```csharp
+```fsharp
 let x = 1 + 2
 let y = doStuff ()
 ```
