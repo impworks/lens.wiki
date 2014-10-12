@@ -176,7 +176,7 @@ match "I have 2 cookies" with
 // Result: "Twice as much will be 4"
 ```
 
-To be able to convert to type `T`, it must provide a `T Parse(string value)` method.
+To be able to convert to type `T`, it must provide a `bool TryParse(string value, out T result)` method. If the `TryParse` method returns false, the next rule will be attempted.
 
 ### Alternate rules
 
