@@ -85,3 +85,19 @@ count 5 4 3 2 true                 // 5
 ```
 
 Please note that there is no explicit array specification on the argument type! `T[]...` would be considered an array of arrays!
+
+### Memoization
+
+Memoization support is built-in in LENS. If you prefix a function with the `pure` modifier, its return value will be cached. Next time you call the function with the same set of arguments, the previously calculated result will be yielded from the cache instead of invoking the function:
+
+```fsharp
+pure fun add:int (x:int y:int) ->
+    println "invoked"
+    x + y
+
+add 1 1 // "invoked"
+add 1 2 // "invoked"
+add 1 2 // no output this time: value is cached
+```
+
+Please keep in mind that the `pure` modifier does not make LENS check the function body for side effects.
