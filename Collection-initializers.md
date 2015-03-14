@@ -34,3 +34,16 @@ let tuple = new (1; "hello"; true)
 ```
 
 Due to the limitations of the .NET framework, a tuple cannot contain more than 7 items. For more values, please use a `record`. Nested tuples also work, but this approach is inferior because it results in clumsy code.
+
+#### Complex expressions
+
+If the collection must be initialized with more complex expressions, there is a multiline indented syntax:
+
+```fsharp
+let values = new [
+    fmt "{0} and {1}" 1 2
+    fmt "and also {0}" 42
+]
+```
+
+Each expression is on its own line without any additional separator. Notice the placement of opening and closing brackets.
