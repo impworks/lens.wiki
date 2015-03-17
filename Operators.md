@@ -7,6 +7,19 @@ The following operators exist in LENS, sorted ascending by priority:
         <td><b>Description</b></td>
     </tr>
     <tr>
+        <td rowspan="3">0</td>
+        <td>&amp;</td>
+        <td>Bitwise AND</td>
+    </tr>
+    <tr>
+        <td>|</td>
+        <td>Bitwise OR</td>
+    </tr>
+    <tr>
+        <td>^</td>
+        <td>Bitwise XOR</td>
+    </tr>
+    <tr>
         <td rowspan="4">1</td>
         <td>&amp;&amp;</td>
         <td>Boolean AND</td>
