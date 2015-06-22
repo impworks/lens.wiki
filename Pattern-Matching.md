@@ -65,7 +65,7 @@ Tuple can be decomposed into its elements, applying a rule to each item:
 ```fsharp
 let tuple = new (1; 2; "test")
 match tuple with
-    (x; y; str) -> fmt "{0} = {1}" str (x + y) // test = 3
+    case (x; y; str) then fmt "{0} = {1}" str (x + y) // test = 3
 ```
 
 #### 5. Arrays and sequences
