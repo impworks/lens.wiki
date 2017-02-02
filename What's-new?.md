@@ -1,16 +1,16 @@
-### Upcoming version
+### Version 4.0
 
 * [Pattern matching](https://github.com/impworks/lens/wiki/Pattern-Matching)
 
 * Shorthand assignment operators:
 
-    ```csharp
+    ```fsharp
     x += 1
     ```
 
 * Enhanced operator semantics for collections - concatenation via `+` operator and repetition via `*`:
 
-    ```csharp
+    ```fsharp
     var data = new [1; 2; 3]
     data + data // [1; 2; 3; 1; 2; 3]
     data * 2    // the same
@@ -22,7 +22,7 @@
 
 * Automatic inference for lambda argument types:
 
-    ```csharp
+    ```fsharp
     new [1; 2; 3; 4; 5]
         |> Where x -> x**2 < 10 // x is inferred to be int
     ```
@@ -32,7 +32,7 @@
 * Instantiation of empty arrays by size, like in C#
 * Partial application for any callable types:
 
-    ```csharp
+    ```fsharp
     let sum = (x:int y:int) -> x + y
     let add3 = sum _ 3
     ```
@@ -61,7 +61,7 @@ Fixed bugs:
     * The entire compiler is now a single assembly of 270 kb.
 * The `for` loop that works as both `for` and `foreach` loops:
 
-    ```csharp
+    ```fsharp
     for a in 1..10 do
         print "a"
     ```
@@ -70,7 +70,7 @@ Fixed bugs:
 * Unitialized variables: `var x : int`
 * Multiline object initializers
 
-    ```csharp
+    ```fsharp
     var x = new [
         "hello there"
         fmt "{0}, {1} and {2}" 1 true 2.5
@@ -80,13 +80,13 @@ Fixed bugs:
 * Various syntax improvements:
     * Function definitions became more clear with arguments in parens:
 
-        ```csharp
+        ```fsharp
         fun add:int (x:int y:int) -> x + y
         ```
 
     * No braces around the single argument of a lambda:
 
-        ```csharp
+        ```fsharp
         getPoints ()
             |> Where (p:Point -> p.X < 10)
             |> Select (p:Point -> fmt "{0}:{1}" p.X p.Y)
@@ -94,7 +94,7 @@ Fixed bugs:
 
     * No braces for `if`, `while` and `catch`:
 
-        ```csharp
+        ```fsharp
         try
             if a > 10 then
                 fail "error"
