@@ -63,7 +63,7 @@ match x with
 Tuple can be decomposed into its elements, applying a rule to each item:
 
 ```fsharp
-let tuple = new (1; 2; "test", "bla")
+let tuple = new (1; 2; "test"; "bla")
 match tuple with
     case (x; y; str; _) then fmt "{0} = {1}" str (x + y) // test = 3
 ```
