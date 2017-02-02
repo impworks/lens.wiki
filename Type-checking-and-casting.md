@@ -35,6 +35,13 @@ Array::FindAll
     <| fx as Predicate<int>
 ```
 
+### Shorthands
+
+The following shorthands are supported in type definitions:
+
+* `T? = Nullable<T>`
+* `T~ = IEnumerable<T>`
+
 #### Read more
 
 * [Delegates](https://github.com/impworks/lens/wiki/Creating-delegates)
