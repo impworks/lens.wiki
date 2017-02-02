@@ -53,7 +53,7 @@ A numeric value can be checked for being in a range. The range borders are inclu
 ```fsharp
 var x = rand 1 10
 match x with
-    case 1..5 then "less than five"
+    case 1..5 then "one, two, three, four or five"
     case 6..8 then "six, seven, eight"
     case _ then "nine or more"
 ```
@@ -63,9 +63,9 @@ match x with
 Tuple can be decomposed into its elements, applying a rule to each item:
 
 ```fsharp
-let tuple = new (1; 2; "test")
+let tuple = new (1; 2; "test", "bla")
 match tuple with
-    case (x; y; str) then fmt "{0} = {1}" str (x + y) // test = 3
+    case (x; y; str; _) then fmt "{0} = {1}" str (x + y) // test = 3
 ```
 
 #### 5. Arrays and sequences
@@ -91,7 +91,7 @@ fun length:int (array:object[]) ->
         case [_; ...x] then 1 + (len x)
 ```
 
-For arrays arrays, `IList<T>` and other collections of finite size, the subsequence can be defined at any position in the rule. For `IEnumerable<T>` objects, however, the subsequence can only be defined as the last item of the rule.
+For arrays arrays, `IList<T>` and other collections of finite size, the subsequence can be defined at any position in the rule. For `IEnumerable<T>` objects, however, the subsequence can only be defined as the last item of the rule. The type of the subsequence value will be equal to the object type itself.
 
 #### 6. Records
 
