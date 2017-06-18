@@ -13,3 +13,7 @@ LENS recognizes literals of the following types:
 Notes:
 * Postfixes for Ling, Float and Decimal types are case-insensitive, e.g. `1f == 1F`
 * Classic strings support escape characters, much like in C#. Verbatim strings (starting with the `@` symbol) represent the backslash as is - to add a quote character, double it: `@"this ""word"" is quoted"`
+
+#### Read more
+
+* [Collection initializers](https://github.com/impworks/lens/wiki/Collection-initializers)
