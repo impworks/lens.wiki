@@ -47,3 +47,7 @@ let values = new [
 ```
 
 Each expression is on its own line without any additional separator. Notice the placement of opening and closing brackets.
+
+#### Read more 
+
+* [Literals](https://github.com/impworks/lens/wiki/Literals/)
