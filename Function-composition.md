@@ -37,3 +37,7 @@ fun add:int (x:int y:int) -> x + y
 let addTwo = int::TryParse<string> :> add 2 _
 addTwo "40" // 42
 ```
+
+#### Read more
+
+* [Partial application](https://github.com/impworks/lens/wiki/Partial-application)
