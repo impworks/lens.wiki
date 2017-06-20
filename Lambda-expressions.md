@@ -50,3 +50,7 @@ let twenty = byFive 4
 ```
 
 You cannot, however, closure ref arguments. This is a limitation of the .NET framework itself.
+
+#### Read more
+
+* [Partial application](https://github.com/impworks/lens/wiki/Partial-application)
