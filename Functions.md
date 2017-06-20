@@ -101,3 +101,10 @@ add 1 2 // no output this time: value is cached
 ```
 
 Please keep in mind that the `pure` modifier does not make LENS check the function body for side effects.
+
+#### Read more
+
+* [Invoking functions](https://github.com/impworks/lens/wiki/Invoking-methods-and-functions)
+* [Anonymous functions (lambdas)](https://github.com/impworks/lens/wiki/Lambda-expressions)
+* [Partial application (currying)](https://github.com/impworks/lens/wiki/Partial-application)
+* [Function composition](https://github.com/impworks/lens/wiki/Function-composition)
