@@ -1,3 +1,21 @@
+### Version 4.1
+
+* [Verbatim strings](https://github.com/impworks/lens/wiki/Literals)
+
+* Multiple variables declaration:
+
+    ```fsharp
+    var a, b, c: Func<int, int>
+    ```
+
+* Shorthand method for function registration on host side:
+
+    ```csharp
+    compiler.RegisterFunction<Func<int, int>>("doubler", x => x * 2);
+    ```
+
+* Fixes for char & regex literals with escape sequences
+
 ### Version 4.0
 
 * [Pattern matching](https://github.com/impworks/lens/wiki/Pattern-Matching)
