@@ -91,7 +91,8 @@ fun length:int (array:object[]) ->
         case [_; ...x] then 1 + (len x)
 ```
 
-For arrays arrays, `IList<T>` and other collections of finite size, the subsequence can be defined at any position in the rule. For `IEnumerable<T>` objects, however, the subsequence can only be defined as the last item of the rule. The type of the subsequence value will be equal to the object type itself.
+For arrays arrays, `IList<T>` and other collections of finite size, the subsequence can be defined at any position in the rule. For `IEnumerable<T>` objects, however, the subsequence can only be defined as the last item of the rule.
+For `IEnumerable<T>`, the type of the subsequence will also be `IEnumerable<T>`, for arrays and lists - `T[]`.
 
 #### 6. Records
 
