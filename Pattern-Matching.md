@@ -88,7 +88,7 @@ fun length:int (array:object[]) ->
     match array with
         case [] then 0
         case [_] then 1
-        case [_; ...x] then 1 + (len x)
+        case [_; ...x] then 1 + (length x)
 ```
 
 For arrays arrays, `IList<T>` and other collections of finite size, the subsequence can be defined at any position in the rule. For `IEnumerable<T>` objects, however, the subsequence can only be defined as the last item of the rule.
@@ -96,7 +96,7 @@ For `IEnumerable<T>`, the type of the subsequence will also be `IEnumerable<T>`,
 
 #### 6. Records
 
-Records and types defined in the LENS script can be decomposed into fields (or label):
+Records defined in the LENS script can be decomposed into fields:
 
 ```fsharp
 record Point
