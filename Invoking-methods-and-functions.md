@@ -39,7 +39,7 @@ a.ToString ()
 If the object is a complex expression (like an invocation), a multiline invocation with the `|>` operator can be used:
 
 ```fsharp
-range 1 10
+1.to 10
     |> ToArray ()
 ```
 
@@ -73,7 +73,7 @@ Sometimes you might want to pass a big expression as a parameter to a function, 
 Extension methods are a syntactic sugar that lets static methods be called on an object. The compiler passes the object as the first argument to the method. This technique is heavily used in LINQ:
 
 ```fsharp
-range 1 10
+1.to 10
     |> Where x -> x % 2 == 0
     |> Select x -> x ** 2
     |> ToList ()
