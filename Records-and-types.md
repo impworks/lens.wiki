@@ -17,6 +17,8 @@ Instances of records are created using the `new` keyword. Records always have tw
 let madTom = new Cat ()
 let mrWhiskers = new Cat "Mr Whiskers" 2 true
 let tardar = new Cat "Tardar Sauce" 1 false
+
+print mrWhiskers.Age // 2
 ```
 
 Records also get `GetHashCode` and equality comparison methods for free!
@@ -46,6 +48,8 @@ If the label does not have a tag, its name is declared as a global read-only pro
 let sp = Spades
 let ace = Ace Spades
 let ten = ValueCard new (Clubs; 10)
+
+print ten.Tag.Item2 // 10
 ```
 
 ### Inheritance
